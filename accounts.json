@@ -1,0 +1,34 @@
+[
+  {
+    "uid": "8306581365",
+    "password": "9B0085D20247173FAD6230F68E248DA90DCE39BEDE42C864C4B64BAA989B36B8",
+    "name": "123456794730",
+    "account_id": "18781292695",
+    "region": "IND",
+    "created_at": "2026-10-18 15:23:37"
+  },
+  {
+    "uid": "8306581376",
+    "password": "43991CC815C605135EDF0FEEF8E2B4557B4AA35BCFD67D594FD864B0E6A69931",
+    "name": "123456208154",
+    "account_id": "18781292727",
+    "region": "IND",
+    "created_at": "2026-10-18 15:23:37"
+  },
+  {
+    "uid": "8306581363",
+    "password": "8DE33C17FD106BA5A7FE54987B15812A1FDBA365B9F8285AD3DBEA958FD11788",
+    "name": "123456504612",
+    "account_id": "18781292766",
+    "region": "IND",
+    "created_at": "2026-10-18 15:23:37"
+  },
+  {
+    "uid": "8306581368",
+    "password": "2B55853668AA1D1FD913AE0F129F9457DF3EC446A6A8A924494E59F2966B8F41",
+    "name": "123456908054",
+    "account_id": "18781292790",
+    "region": "IND",
+    "created_at": "2026-10-18 15:23:37"
+  }
+]
